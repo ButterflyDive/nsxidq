@@ -1,0 +1,4 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+# Markdown code blocks in the docsite are formatted to the rendered column (see tests/test_site.py).
+extend = "../pyproject.toml"
+line-length = 72

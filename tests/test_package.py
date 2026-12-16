@@ -1,0 +1,9 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+"""WP0 placeholder: the package imports and carries a version."""
+
+import tradespace as hts
+
+
+def test_version_is_a_string() -> None:
+    assert isinstance(hts.__version__, str)
+    assert hts.__version__

@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.ipynb_checkpoints/
+
+# uv / environments
+.venv/
+
+# site builds and generated docs pages
+_site/
+_stage/
+docs/generated/
+
+# OS / editors
+.DS_Store
+.vscode/
+.idea/
+
+# WP45 example caches (hash-checked downloads; nothing redistributed)
+examples/perovskite/data/
+examples/amniote/data/
+examples/wheat/data/
+
+# local copies of removed work-package documents
+work-packages/archive/
+examples/kitchenham/data/
